@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: Release tag containing physics-animation-site.zip
+        description: Published release tag containing physics-animation-site.zip
         type: string
         required: true
       publish:
@@ -37,7 +37,7 @@ jobs:
           path: public/
 
   deploy:
-    if: github.event_name == 'release' || inputs.publish
+    if: (github.event_name == 'release' && github.event.repository.has_pages) || inputs.publish
     needs: prepare
     runs-on: ubuntu-latest
     permissions:
