@@ -1,6 +1,6 @@
 # 高考物理仿真实验室
 
-GitHub Pages 发布路径为 `/gaokao-physics/`。首页打开 ZIP 工作台，可下载示例或完整题包，导入后播放、步进或查看速度图。「内置真题」打开按年份、考区组织的题库。
+[打开内置题库](https://lizhuolun2010.github.io/gaokao-physics/)，按年份和考区选题、播放或步进。顶部的「ZIP 工作台」可导入自制题包。[题目仿真开发指南](https://lizhuolun2010.github.io/gaokao-physics/simulation-guide.html) 提供可直接运行的示例和验收方法。
 
 ## 发布
 
